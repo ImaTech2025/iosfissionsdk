@@ -55974,126 +55974,126 @@
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 913,
+      "offset": 1084,
       "length": 13,
       "value": "\"switch: off\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 995,
+      "offset": 1166,
       "length": 24,
       "value": "\"checkDifferenceAppList\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 1167,
+      "offset": 1338,
       "length": 69,
       "value": "\"checkDifferenceAppList failed: LSApplicationQueriesSchemes is empty\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "BooleanLiteral",
-      "offset": 1319,
+      "offset": 1490,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 1545,
+      "offset": 1716,
       "length": 33,
       "value": "\"lastInstalledAppList is not nil\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "BooleanLiteral",
-      "offset": 1632,
+      "offset": 1803,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 1674,
+      "offset": 1845,
       "length": 29,
       "value": "\"lastInstalledAppList is nil\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "BooleanLiteral",
-      "offset": 2125,
+      "offset": 2296,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2260,
+      "offset": 2431,
       "length": 29,
       "value": "\"new installed: \""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2288,
+      "offset": 2459,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2524,
+      "offset": 2695,
       "length": 29,
       "value": "\"new installed: \""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2552,
+      "offset": 2723,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "IntegerLiteral",
-      "offset": 2816,
+      "offset": 2987,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2857,
+      "offset": 3028,
       "length": 39,
       "value": "\"difference list: \""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 2895,
+      "offset": 3066,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 3353,
+      "offset": 3524,
       "length": 57,
       "value": "\"report failed with error: \""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "StringLiteral",
-      "offset": 3409,
+      "offset": 3580,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/AppList\/FSAdStars.swift",
       "kind": "IntegerLiteral",
-      "offset": 4006,
+      "offset": 4177,
       "length": 1,
       "value": "0"
     },
