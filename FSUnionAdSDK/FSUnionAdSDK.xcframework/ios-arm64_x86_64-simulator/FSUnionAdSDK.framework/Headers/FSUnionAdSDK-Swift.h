@@ -529,12 +529,15 @@ SWIFT_CLASS("_TtC12FSUnionAdSDK9FSUnionAd")
 @property (nonatomic, readonly, copy) NSString * _Nullable dspName;
 @property (nonatomic, readonly, copy) NSString * _Nullable dspID;
 @property (nonatomic, readonly, copy) NSString * _Nullable sid;
+@property (nonatomic, readonly) int32_t conversionTarget;
 @property (nonatomic, readonly, copy) NSString * _Nullable enECPM;
 @property (nonatomic, readonly) uint32_t dealType;
 @property (nonatomic, readonly) BOOL disableCpmFilter;
 @property (nonatomic, readonly) NSInteger shakeSensitivity;
 @property (nonatomic, readonly) enum FSAdInteractionType interactionType;
 @property (nonatomic) enum FSAdClickType clickType;
+/// 外部配置的广告请求的通用信息
+@property (nonatomic, copy) NSDictionary<NSString *, id> * _Nonnull extra;
 /// 静音开关
 @property (nonatomic) BOOL videoMuted;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
@@ -1651,12 +1654,15 @@ SWIFT_CLASS("_TtC12FSUnionAdSDK9FSUnionAd")
 @property (nonatomic, readonly, copy) NSString * _Nullable dspName;
 @property (nonatomic, readonly, copy) NSString * _Nullable dspID;
 @property (nonatomic, readonly, copy) NSString * _Nullable sid;
+@property (nonatomic, readonly) int32_t conversionTarget;
 @property (nonatomic, readonly, copy) NSString * _Nullable enECPM;
 @property (nonatomic, readonly) uint32_t dealType;
 @property (nonatomic, readonly) BOOL disableCpmFilter;
 @property (nonatomic, readonly) NSInteger shakeSensitivity;
 @property (nonatomic, readonly) enum FSAdInteractionType interactionType;
 @property (nonatomic) enum FSAdClickType clickType;
+/// 外部配置的广告请求的通用信息
+@property (nonatomic, copy) NSDictionary<NSString *, id> * _Nonnull extra;
 /// 静音开关
 @property (nonatomic) BOOL videoMuted;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;

@@ -338,6 +338,9 @@ public enum FSUnionAdType {
   @objc public var sid: Swift.String? {
     @objc get
   }
+  @objc public var conversionTarget: Swift.Int32 {
+    @objc get
+  }
   @objc public var enECPM: Swift.String? {
     @objc get
   }
@@ -354,6 +357,7 @@ public enum FSUnionAdType {
     @objc get
   }
   @objc public var clickType: FSUnionAdSDK.FSAdClickType
+  @objc public var extra: [Swift.String : Any]
   @objc public var videoMuted: Swift.Bool {
     @objc get
     @objc set
