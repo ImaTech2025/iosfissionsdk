@@ -58676,112 +58676,126 @@
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 1934,
+      "offset": 1938,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
+      "kind": "StringLiteral",
+      "offset": 1958,
       "length": 5,
       "value": "\"uid\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 1970,
+      "offset": 1994,
       "length": 11,
       "value": "\"timestamp\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 2010,
+      "offset": 2034,
       "length": 8,
       "value": "\"adxExt\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 2399,
+      "offset": 2080,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
+      "kind": "StringLiteral",
+      "offset": 2447,
       "length": 51,
       "value": "\"Reward notification parameters are not valid JSON\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 2578,
+      "offset": 2626,
       "length": 12,
       "value": "\"User-Agent\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 2914,
+      "offset": 2962,
       "length": 50,
       "value": "\"Reward notification URL or encryption is invalid\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 3322,
+      "offset": 3370,
       "length": 31,
       "value": "\"Reward notification succeeded\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 3492,
+      "offset": 3540,
       "length": 47,
       "value": "\"Reward notification failed after retry policy\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "Array",
-      "offset": 3840,
+      "offset": 3888,
       "length": 17,
       "value": "[\"http\", \"https\"]"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "Array",
-      "offset": 3974,
+      "offset": 4022,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4007,
+      "offset": 4055,
       "length": 3,
       "value": "\"d\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4088,
+      "offset": 4136,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4148,
+      "offset": 4196,
       "length": 3,
       "value": "\"&\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4155,
+      "offset": 4203,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4160,
+      "offset": 4208,
       "length": 3,
       "value": "\"&\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Core\/RewardTask\/RewardTask.swift",
       "kind": "StringLiteral",
-      "offset": 4225,
+      "offset": 4273,
       "length": 4,
       "value": "\"d=\""
     },
@@ -65389,415 +65403,450 @@
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 20828,
+      "offset": 20292,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20974,
+      "offset": 20438,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20994,
+      "offset": 20458,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21012,
+      "offset": 20476,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21030,
+      "offset": 20494,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21049,
+      "offset": 20513,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20974,
+      "offset": 20438,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20994,
+      "offset": 20458,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21012,
+      "offset": 20476,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21030,
+      "offset": 20494,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21049,
+      "offset": 20513,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20974,
+      "offset": 20438,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 20994,
+      "offset": 20458,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21012,
+      "offset": 20476,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21030,
+      "offset": 20494,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21049,
+      "offset": 20513,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21184,
+      "offset": 20648,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21195,
+      "offset": 20659,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21208,
+      "offset": 20672,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21223,
+      "offset": 20687,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21238,
+      "offset": 20702,
       "length": 5,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21253,
+      "offset": 20717,
       "length": 6,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21269,
+      "offset": 20733,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21286,
+      "offset": 20750,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21303,
+      "offset": 20767,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21320,
+      "offset": 20784,
       "length": 9,
       "value": "9"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21184,
+      "offset": 20648,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21195,
+      "offset": 20659,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21208,
+      "offset": 20672,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21223,
+      "offset": 20687,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21238,
+      "offset": 20702,
       "length": 5,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21253,
+      "offset": 20717,
       "length": 6,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21269,
+      "offset": 20733,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21286,
+      "offset": 20750,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21303,
+      "offset": 20767,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21320,
+      "offset": 20784,
       "length": 9,
       "value": "9"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21184,
+      "offset": 20648,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21195,
+      "offset": 20659,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21208,
+      "offset": 20672,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21223,
+      "offset": 20687,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21238,
+      "offset": 20702,
       "length": 5,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21253,
+      "offset": 20717,
       "length": 6,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21269,
+      "offset": 20733,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21286,
+      "offset": 20750,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21303,
+      "offset": 20767,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21320,
+      "offset": 20784,
       "length": 9,
       "value": "9"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 21850,
+      "offset": 21314,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 21954,
+      "offset": 21418,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 22048,
+      "offset": 21512,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 22140,
+      "offset": 21604,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 22238,
+      "offset": 21702,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 22340,
+      "offset": 21804,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 22798,
+      "offset": 22262,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 22904,
+      "offset": 22368,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 23021,
+      "offset": 22485,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 23136,
+      "offset": 22600,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 23241,
+      "offset": 22705,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 23343,
+      "offset": 22807,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 23448,
+      "offset": 22912,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24051,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 24149,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24249,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "StringLiteral",
+      "offset": 24369,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "StringLiteral",
+      "offset": 24484,
+      "length": 2,
+      "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
@@ -65808,743 +65857,708 @@
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "IntegerLiteral",
-      "offset": 24685,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 24785,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "StringLiteral",
-      "offset": 24905,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "StringLiteral",
-      "offset": 25020,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "BooleanLiteral",
-      "offset": 25123,
+      "offset": 24687,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 25223,
+      "offset": 24795,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 25331,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "BooleanLiteral",
-      "offset": 25433,
+      "offset": 24897,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 25962,
+      "offset": 25426,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 26060,
+      "offset": 25524,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 26161,
+      "offset": 25625,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 26277,
+      "offset": 25741,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 26392,
+      "offset": 25856,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 26495,
+      "offset": 25959,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 26595,
+      "offset": 26059,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 26703,
+      "offset": 26167,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 26805,
+      "offset": 26269,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 27820,
+      "offset": 27284,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 28085,
+      "offset": 27549,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 28191,
+      "offset": 27655,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 28310,
+      "offset": 27774,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 28499,
+      "offset": 27963,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 28603,
+      "offset": 28067,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 28707,
+      "offset": 28171,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 28802,
+      "offset": 28266,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29312,
+      "offset": 28776,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29417,
+      "offset": 28881,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29518,
+      "offset": 28982,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29625,
+      "offset": 29089,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29768,
+      "offset": 29232,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29779,
+      "offset": 29243,
       "length": 7,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29796,
+      "offset": 29260,
       "length": 8,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29814,
+      "offset": 29278,
       "length": 10,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29834,
+      "offset": 29298,
       "length": 11,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29768,
+      "offset": 29232,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29779,
+      "offset": 29243,
       "length": 7,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29796,
+      "offset": 29260,
       "length": 8,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29814,
+      "offset": 29278,
       "length": 10,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29834,
+      "offset": 29298,
       "length": 11,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29768,
+      "offset": 29232,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29779,
+      "offset": 29243,
       "length": 7,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29796,
+      "offset": 29260,
       "length": 8,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29814,
+      "offset": 29278,
       "length": 10,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 29834,
+      "offset": 29298,
       "length": 11,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 30249,
+      "offset": 29713,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30354,
+      "offset": 29818,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30471,
+      "offset": 29935,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30745,
+      "offset": 30209,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30756,
+      "offset": 30220,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30761,
+      "offset": 30225,
       "length": 18,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30781,
+      "offset": 30245,
       "length": 6,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30745,
+      "offset": 30209,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30756,
+      "offset": 30220,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30761,
+      "offset": 30225,
       "length": 18,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30781,
+      "offset": 30245,
       "length": 6,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30745,
+      "offset": 30209,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30756,
+      "offset": 30220,
       "length": 3,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30761,
+      "offset": 30225,
       "length": 18,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30781,
+      "offset": 30245,
       "length": 6,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30926,
+      "offset": 30390,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30937,
+      "offset": 30401,
       "length": 5,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30952,
+      "offset": 30416,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30967,
+      "offset": 30431,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30982,
+      "offset": 30446,
       "length": 10,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31002,
+      "offset": 30466,
       "length": 9,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31021,
+      "offset": 30485,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31038,
+      "offset": 30502,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31055,
+      "offset": 30519,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30926,
+      "offset": 30390,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30937,
+      "offset": 30401,
       "length": 5,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30952,
+      "offset": 30416,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30967,
+      "offset": 30431,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30982,
+      "offset": 30446,
       "length": 10,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31002,
+      "offset": 30466,
       "length": 9,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31021,
+      "offset": 30485,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31038,
+      "offset": 30502,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31055,
+      "offset": 30519,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30926,
+      "offset": 30390,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30937,
+      "offset": 30401,
       "length": 5,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30952,
+      "offset": 30416,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30967,
+      "offset": 30431,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 30982,
+      "offset": 30446,
       "length": 10,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31002,
+      "offset": 30466,
       "length": 9,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31021,
+      "offset": 30485,
       "length": 7,
       "value": "6"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31038,
+      "offset": 30502,
       "length": 7,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 31055,
+      "offset": 30519,
       "length": 7,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 32002,
+      "offset": 31466,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 32105,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "BooleanLiteral",
-      "offset": 32211,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32320,
+      "offset": 31569,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 33079,
+      "offset": 31675,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33189,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33289,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33383,
+      "offset": 31784,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 33485,
+      "offset": 32543,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33590,
+      "offset": 32653,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33707,
+      "offset": 32753,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 32847,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "BooleanLiteral",
+      "offset": 32949,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 33054,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 33171,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33805,
+      "offset": 33269,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33902,
+      "offset": 33366,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "IntegerLiteral",
-      "offset": 33999,
+      "offset": 33463,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 34101,
+      "offset": 33565,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 34201,
+      "offset": 33665,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 34309,
+      "offset": 33773,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 34429,
+      "offset": 33893,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "StringLiteral",
-      "offset": 34544,
+      "offset": 34008,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yoser\/Desktop\/SDK_Build_Dir\/FSUnionAdSDK\/FSUnionAdSDK\/Source\/Network\/Data\/AdResponseData.swift",
       "kind": "BooleanLiteral",
-      "offset": 34643,
+      "offset": 34107,
       "length": 4,
       "value": "true"
     },
