@@ -875,11 +875,11 @@ SWIFT_CLASS("_TtC12FSUnionAdSDK10FSSplashAd")
 @end
 
 
-
-
 @interface FSSplashAd (SWIFT_EXTENSION(FSUnionAdSDK))
 - (NSString * _Nonnull)price SWIFT_WARN_UNUSED_RESULT;
 @end
+
+
 
 
 
@@ -966,6 +966,13 @@ SWIFT_CLASS("_TtC12FSUnionAdSDK12FSTwinAdView")
 
 
 
+
+
+SWIFT_CLASS("_TtC12FSUnionAdSDK15FSUserAgentTool")
+@interface FSUserAgentTool : NSObject
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
 
 @class UIButton;
 

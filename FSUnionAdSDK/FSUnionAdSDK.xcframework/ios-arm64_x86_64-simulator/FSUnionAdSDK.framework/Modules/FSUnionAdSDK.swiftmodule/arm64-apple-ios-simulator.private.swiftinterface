@@ -526,6 +526,13 @@ extension FSUnionAdSDK.WfVideoPlayerView.State : Swift.Equatable {
   @objc public var customUnionLogo: UIKit.UIImage?
   @objc deinit
 }
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers final public class FSUserAgentTool : ObjectiveC.NSObject {
+  public static let shared: FSUnionAdSDK.FSUserAgentTool
+  final public var userAgent: Swift.String? {
+    get
+  }
+  @objc deinit
+}
 extension Foundation.Data {
   public init(hex: Swift.String)
   public var bytes: Swift.Array<Swift.UInt8> {
